@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="h3 mb-3">Dashboard</h1>
+<ul class="list-group">
+  <li class="list-group-item d-flex justify-content-between">Total <strong>{{ total }}</strong></li>
+  <li class="list-group-item d-flex justify-content-between">Applied <strong>{{ applied }}</strong></li>
+  <li class="list-group-item d-flex justify-content-between">Interview <strong>{{ interview }}</strong></li>
+  <li class="list-group-item d-flex justify-content-between">Offer <strong>{{ offer }}</strong></li>
+  <li class="list-group-item d-flex justify-content-between">Rejected <strong>{{ rejected }}</strong></li>
+</ul>
+{% endblock %}

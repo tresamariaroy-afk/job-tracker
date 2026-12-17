@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="h3">Delete application?</h1>
+<p>{{ job.role }} at {{ job.company }} will be removed permanently.</p>
+<form method="post">
+  {% csrf_token %}
+  <button type="submit" class="btn btn-danger">Delete application</button>
+  <a class="btn btn-link" href="{% url 'list' %}">Cancel</a>
+</form>
+{% endblock %}
